@@ -404,7 +404,7 @@
         {
             "if": "(group1Enable && group1Password == '') || (group2Enable && group2Password == '') || (group3Enable && group3Password == '') || (group4Enable && group4Password == '')",
             "display": "Open Group",
-            "description": "An enabled group has an empty password: anyone can join with its rights.",
+            "description": "Warning: An enabled group has an empty password: anyone can join with its rights.",
             "variables": [],
             "order": 6
         }
