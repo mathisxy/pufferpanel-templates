@@ -2,14 +2,6 @@
     "type": "enshrouded",
     "display": "Enshrouded Server",
     "data": {
-        "adminPassword": {
-            "type": "string",
-            "value": "",
-            "display": "Admin Group Password",
-            "desc": "Kick/ban, inventories, edit world and base.",
-            "required": false,
-            "userEdit": true
-        },
         "enableTextChat": {
             "type": "boolean",
             "value": false,
@@ -21,14 +13,6 @@
             "type": "boolean",
             "value": false,
             "display": "Enable Voice Chat",
-            "required": false,
-            "userEdit": true
-        },
-        "friendPassword": {
-            "type": "string",
-            "value": "",
-            "display": "Friend Group Password",
-            "desc": "Inventories, edit world and base.",
             "required": false,
             "userEdit": true
         },
@@ -62,14 +46,6 @@
                 }
             ]
         },
-        "guestPassword": {
-            "type": "string",
-            "value": "",
-            "display": "Guest Group Password",
-            "desc": "Join only, no changes.",
-            "required": false,
-            "userEdit": true
-        },
         "queryPort": {
             "type": "integer",
             "value": 15637,
@@ -94,11 +70,259 @@
             "required": true,
             "userEdit": true
         },
-        "visitorPassword": {
+        "group1Enable": {
+            "type": "boolean",
+            "value": true,
+            "display": "Enabled",
+            "desc": "On: this group is written to the config on start. Off: it is not written and stays unchanged in the file.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1Password": {
             "type": "string",
             "value": "",
-            "display": "Visitor Group Password",
-            "desc": "Join only, no changes.",
+            "display": "Group Password",
+            "desc": "Players join with it. Empty: anyone can join with this group's rights. Set passwords must differ.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1CanKickBan": {
+            "type": "boolean",
+            "value": true,
+            "display": "Kick/Ban",
+            "desc": "Kick and ban players.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1CanAccessInventories": {
+            "type": "boolean",
+            "value": true,
+            "display": "Open Inventories",
+            "desc": "Open chests and containers in bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1CanEditWorld": {
+            "type": "boolean",
+            "value": true,
+            "display": "Edit World",
+            "desc": "Dig and build outside of bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1CanEditBase": {
+            "type": "boolean",
+            "value": true,
+            "display": "Edit Base",
+            "desc": "Add and remove blocks inside bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1CanExtendBase": {
+            "type": "boolean",
+            "value": true,
+            "display": "Extend Base",
+            "desc": "Place, upgrade and remove Flame Altars.",
+            "required": false,
+            "userEdit": true
+        },
+        "group1ReservedSlots": {
+            "type": "integer",
+            "value": 0,
+            "display": "Reserved Slots",
+            "desc": "Slots kept free for this group. 0-16.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2Enable": {
+            "type": "boolean",
+            "value": false,
+            "display": "Enabled",
+            "desc": "On: this group is written to the config on start. Off: it is not written and stays unchanged in the file.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2Password": {
+            "type": "string",
+            "value": "",
+            "display": "Group Password",
+            "desc": "Players join with it. Empty: anyone can join with this group's rights. Set passwords must differ.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2CanKickBan": {
+            "type": "boolean",
+            "value": false,
+            "display": "Kick/Ban",
+            "desc": "Kick and ban players.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2CanAccessInventories": {
+            "type": "boolean",
+            "value": true,
+            "display": "Open Inventories",
+            "desc": "Open chests and containers in bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2CanEditWorld": {
+            "type": "boolean",
+            "value": true,
+            "display": "Edit World",
+            "desc": "Dig and build outside of bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2CanEditBase": {
+            "type": "boolean",
+            "value": true,
+            "display": "Edit Base",
+            "desc": "Add and remove blocks inside bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2CanExtendBase": {
+            "type": "boolean",
+            "value": false,
+            "display": "Extend Base",
+            "desc": "Place, upgrade and remove Flame Altars.",
+            "required": false,
+            "userEdit": true
+        },
+        "group2ReservedSlots": {
+            "type": "integer",
+            "value": 0,
+            "display": "Reserved Slots",
+            "desc": "Slots kept free for this group. 0-16.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3Enable": {
+            "type": "boolean",
+            "value": false,
+            "display": "Enabled",
+            "desc": "On: this group is written to the config on start. Off: it is not written and stays unchanged in the file.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3Password": {
+            "type": "string",
+            "value": "",
+            "display": "Group Password",
+            "desc": "Players join with it. Empty: anyone can join with this group's rights. Set passwords must differ.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3CanKickBan": {
+            "type": "boolean",
+            "value": false,
+            "display": "Kick/Ban",
+            "desc": "Kick and ban players.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3CanAccessInventories": {
+            "type": "boolean",
+            "value": false,
+            "display": "Open Inventories",
+            "desc": "Open chests and containers in bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3CanEditWorld": {
+            "type": "boolean",
+            "value": true,
+            "display": "Edit World",
+            "desc": "Dig and build outside of bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3CanEditBase": {
+            "type": "boolean",
+            "value": false,
+            "display": "Edit Base",
+            "desc": "Add and remove blocks inside bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3CanExtendBase": {
+            "type": "boolean",
+            "value": false,
+            "display": "Extend Base",
+            "desc": "Place, upgrade and remove Flame Altars.",
+            "required": false,
+            "userEdit": true
+        },
+        "group3ReservedSlots": {
+            "type": "integer",
+            "value": 0,
+            "display": "Reserved Slots",
+            "desc": "Slots kept free for this group. 0-16.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4Enable": {
+            "type": "boolean",
+            "value": false,
+            "display": "Enabled",
+            "desc": "On: this group is written to the config on start. Off: it is not written and stays unchanged in the file.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4Password": {
+            "type": "string",
+            "value": "",
+            "display": "Group Password",
+            "desc": "Players join with it. Empty: anyone can join with this group's rights. Set passwords must differ.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4CanKickBan": {
+            "type": "boolean",
+            "value": false,
+            "display": "Kick/Ban",
+            "desc": "Kick and ban players.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4CanAccessInventories": {
+            "type": "boolean",
+            "value": false,
+            "display": "Open Inventories",
+            "desc": "Open chests and containers in bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4CanEditWorld": {
+            "type": "boolean",
+            "value": false,
+            "display": "Edit World",
+            "desc": "Dig and build outside of bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4CanEditBase": {
+            "type": "boolean",
+            "value": false,
+            "display": "Edit Base",
+            "desc": "Add and remove blocks inside bases.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4CanExtendBase": {
+            "type": "boolean",
+            "value": false,
+            "display": "Extend Base",
+            "desc": "Place, upgrade and remove Flame Altars.",
+            "required": false,
+            "userEdit": true
+        },
+        "group4ReservedSlots": {
+            "type": "integer",
+            "value": 0,
+            "display": "Reserved Slots",
+            "desc": "Slots kept free for this group. 0-16.",
             "required": false,
             "userEdit": true
         }
@@ -118,22 +342,71 @@
             "order": 1
         },
         {
-            "display": "Group Passwords",
-            "description": "Empty means no password. Once one is empty, all below must be empty too. Set passwords must differ.",
+            "display": "Group 1: Admin",
+            "description": "Enabled groups are written to enshrouded_server.json on start. Disabled groups are not written and stay unchanged in the file.",
             "variables": [
-                "adminPassword",
-                "friendPassword",
-                "guestPassword",
-                "visitorPassword"
+                "group1Enable",
+                "group1Password",
+                "group1CanKickBan",
+                "group1CanAccessInventories",
+                "group1CanEditWorld",
+                "group1CanEditBase",
+                "group1CanExtendBase",
+                "group1ReservedSlots"
             ],
             "order": 2
         },
         {
-            "if": "(adminPassword == '' && friendPassword != '') || (friendPassword == '' && guestPassword != '') || (guestPassword == '' && visitorPassword != '')",
-            "display": "Invalid Group Passwords",
-            "description": "A password is set below an empty one. The server will not start.",
-            "variables": [],
+            "display": "Group 2: Friend",
+            "description": "Enabled groups are written to enshrouded_server.json on start. Disabled groups are not written and stay unchanged in the file.",
+            "variables": [
+                "group2Enable",
+                "group2Password",
+                "group2CanKickBan",
+                "group2CanAccessInventories",
+                "group2CanEditWorld",
+                "group2CanEditBase",
+                "group2CanExtendBase",
+                "group2ReservedSlots"
+            ],
             "order": 3
+        },
+        {
+            "display": "Group 3: Guest",
+            "description": "Enabled groups are written to enshrouded_server.json on start. Disabled groups are not written and stay unchanged in the file.",
+            "variables": [
+                "group3Enable",
+                "group3Password",
+                "group3CanKickBan",
+                "group3CanAccessInventories",
+                "group3CanEditWorld",
+                "group3CanEditBase",
+                "group3CanExtendBase",
+                "group3ReservedSlots"
+            ],
+            "order": 4
+        },
+        {
+            "display": "Group 4: Visitor",
+            "description": "Enabled groups are written to enshrouded_server.json on start. Disabled groups are not written and stay unchanged in the file.",
+            "variables": [
+                "group4Enable",
+                "group4Password",
+                "group4CanKickBan",
+                "group4CanAccessInventories",
+                "group4CanEditWorld",
+                "group4CanEditBase",
+                "group4CanExtendBase",
+                "group4ReservedSlots"
+            ],
+            "order": 5
+        },
+        {
+            "if": "(group1Enable && group1Password == '') || (group2Enable && group2Password == '') || (group3Enable && group3Password == '') || (group4Enable && group4Password == '')",
+            "display": "Open Group",
+            "description": "An enabled group has an empty password: anyone can join with its rights.",
+            "variables": [],
+            "order": 6
         }
     ],
     "install": [
@@ -150,13 +423,6 @@
         "stopCode": 2,
         "pre": [
             {
-                "if": "(adminPassword == '' && friendPassword != '') || (friendPassword == '' && guestPassword != '') || (guestPassword == '' && visitorPassword != '')",
-                "type": "command",
-                "commands": [
-                    "sh -c \"echo 'Invalid group passwords: a password is set below an empty one.'; exit 1\""
-                ]
-            },
-            {
                 "type": "command",
                 "commands": [
                     "steamcmd +@sSteamCmdForcePlatformType windows +force_install_dir /pufferpanel +login anonymous +app_update 2278520 +quit"
@@ -165,7 +431,7 @@
             {
                 "type": "writefile",
                 "target": "update_config.jq",
-                "text": "# Groups top to bottom. The first group with an empty password is open to everyone,\n# so the groups below it are unreachable and get removed.\ndef groups: [\n  {\"name\": \"Admin\",   \"password\": ($ENV.ENSHROUDED_ADMIN_PASSWORD   // \"\")},\n  {\"name\": \"Friend\",  \"password\": ($ENV.ENSHROUDED_FRIEND_PASSWORD  // \"\")},\n  {\"name\": \"Guest\",   \"password\": ($ENV.ENSHROUDED_GUEST_PASSWORD   // \"\")},\n  {\"name\": \"Visitor\", \"password\": ($ENV.ENSHROUDED_VISITOR_PASSWORD // \"\")}\n];\n\n# Update the password of an existing group (keeping its permissions) or add the group.\ndef upsert($g):\n  if any(.[]; .name == $g.name)\n  then map(if .name == $g.name then .password = $g.password else . end)\n  else . + [$g] end;\n\n(groups | (map(.password == \"\") | index(true)) // length) as $open\n| (groups[$open + 1:] | map(.name)) as $removed\n| .name = ($ENV.ENSHROUDED_SERVER_NAME // \"\")\n| .queryPort = ${queryPort}\n| .slotCount = ${slotCount}\n| .enableVoiceChat = ${enableVoiceChat}\n| .enableTextChat = ${enableTextChat}\n| .gameSettingsPreset = \"${gameSettingsPreset}\"\n| .userGroups = (.userGroups // []\n    | map(select(.name | IN($removed[]) | not))\n    | reduce groups[:$open + 1][] as $g (.; upsert($g)))\n"
+                "text": "# One entry per group. Only enabled groups are written.\ndef slot($name; $password; $kickBan; $inventories; $editWorld; $editBase; $extendBase; $reserved):\n  {name: $name, password: $password, canKickBan: $kickBan, canAccessInventories: $inventories,\n   canEditWorld: $editWorld, canEditBase: $editBase, canExtendBase: $extendBase, reservedSlots: $reserved};\n\ndef enabled: [\n  if ${group1Enable} then slot(\"Admin\"; $ENV.ENSHROUDED_GROUP1_PASSWORD // \"\"; ${group1CanKickBan}; ${group1CanAccessInventories}; ${group1CanEditWorld}; ${group1CanEditBase}; ${group1CanExtendBase}; ${group1ReservedSlots}) else empty end,\n  if ${group2Enable} then slot(\"Friend\"; $ENV.ENSHROUDED_GROUP2_PASSWORD // \"\"; ${group2CanKickBan}; ${group2CanAccessInventories}; ${group2CanEditWorld}; ${group2CanEditBase}; ${group2CanExtendBase}; ${group2ReservedSlots}) else empty end,\n  if ${group3Enable} then slot(\"Guest\"; $ENV.ENSHROUDED_GROUP3_PASSWORD // \"\"; ${group3CanKickBan}; ${group3CanAccessInventories}; ${group3CanEditWorld}; ${group3CanEditBase}; ${group3CanExtendBase}; ${group3ReservedSlots}) else empty end,\n  if ${group4Enable} then slot(\"Visitor\"; $ENV.ENSHROUDED_GROUP4_PASSWORD // \"\"; ${group4CanKickBan}; ${group4CanAccessInventories}; ${group4CanEditWorld}; ${group4CanEditBase}; ${group4CanExtendBase}; ${group4ReservedSlots}) else empty end\n];\n\n# Replace the group with the same name or append it. Nothing is ever removed.\ndef upsert($g):\n  if any(.[]; .name == $g.name)\n  then map(if .name == $g.name then $g else . end)\n  else . + [$g] end;\n\n# Set passwords must be unique, otherwise the server may refuse the config.\ndef duplicate_passwords:\n  (map(select(.password != \"\") | .password) | length)\n  != (map(select(.password != \"\") | .password) | unique | length);\n\n.name = ($ENV.ENSHROUDED_SERVER_NAME // \"\")\n| .queryPort = ${queryPort}\n| .slotCount = ${slotCount}\n| .enableVoiceChat = ${enableVoiceChat}\n| .enableTextChat = ${enableTextChat}\n| .gameSettingsPreset = \"${gameSettingsPreset}\"\n| .userGroups = ((.userGroups // []) | reduce enabled[] as $g (.; upsert($g)))\n| if (.userGroups | duplicate_passwords) then error(\"Group passwords must be unique, see the group settings\") else . end\n"
             },
             {
                 "type": "command",
@@ -176,16 +442,16 @@
         ],
         "environmentVars": {
             "DISPLAY": "",
-            "ENSHROUDED_ADMIN_PASSWORD": "${adminPassword}",
-            "ENSHROUDED_FRIEND_PASSWORD": "${friendPassword}",
-            "ENSHROUDED_GUEST_PASSWORD": "${guestPassword}",
             "ENSHROUDED_SERVER_NAME": "${serverName}",
-            "ENSHROUDED_VISITOR_PASSWORD": "${visitorPassword}",
             "HOME": "/pufferpanel",
             "WINEARCH": "win64",
             "WINEDEBUG": "-all",
             "WINEDLLOVERRIDES": "mscoree=d;mshtml=d",
-            "WINEPREFIX": "/pufferpanel/.wine"
+            "WINEPREFIX": "/pufferpanel/.wine",
+            "ENSHROUDED_GROUP1_PASSWORD": "${group1Password}",
+            "ENSHROUDED_GROUP2_PASSWORD": "${group2Password}",
+            "ENSHROUDED_GROUP3_PASSWORD": "${group3Password}",
+            "ENSHROUDED_GROUP4_PASSWORD": "${group4Password}"
         },
         "stdin": {
             "type": "stdin"
@@ -203,9 +469,9 @@
     "supportedEnvironments": [
         {
             "type": "docker",
-            "image": "halalixy/enshrouded-server:latest",
             "networkName": "host",
-            "portBindings": []
+            "portBindings": [],
+            "image": "halalixy/enshrouded-server:latest"
         }
     ],
     "requirements": {},
